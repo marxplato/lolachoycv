@@ -1,173 +1,658 @@
 <!DOCTYPE html>
-<html lang="en" dir="ltr">
-  <head>
-    <meta charset="utf-8">
-    <title>Lola Choy Profile</title>
-    <link rel="stylesheet" href="css/styles.css">
-    <link rel="icon" href="favicon.ico">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Merriweather&family=Montserrat&family=Sacramento&display=swap" rel="stylesheet">
-  </head>
-  <body>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lola Choy - Human Growth Catalyst</title>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Montserrat:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <style>
+        :root {
+            --primary-color: #2c3e50; /* Dark Blue */
+            --secondary-color: #34495e; /* Slightly lighter dark blue */
+            --accent-color: #e74c3c; /* Red for highlights */
+            --text-color: #333;
+            --light-text-color: #f4f7f6;
+            --background-light: #f4f7f6;
+            --background-dark: #222;
+            --card-background: #fff;
+            --border-color: #eee;
+        }
 
-    <div class="top-container">
-      <img class="top-cloud" src="images/cloud.png" alt="cloud-img">
-      <h1>I am Lola Choy</h1>
-      <h2>Interactive Resume</h2>
-      <img class="bottom-cloud" src="images/cloud.png" alt="cloud-img">
-      <img src="images/mountain.png" alt="mountain-img">
-    </div>
+        body {
+            font-family: 'Montserrat', sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: var(--background-light);
+            color: var(--text-color);
+            line-height: 1.6;
+            scroll-behavior: smooth;
+        }
 
-    <div class="middle-container">
-      <div class="profile">
-        <img class="profile" width="100" src="images/manchoy.png" alt="lolachoyphoto">
-        <h2>About me.</h2>
-        <p class="introduction">
-          As a Human Resources & Career Development professional with over 4 years of experience in MNCs and education, 
-          I offer a high-impact 'Value Prospectus' built on three core pillars: Empathetic People Development, Global Operations Excellence, 
-          and Analytical Strategic Impact. I combine a Philosophy-trained analytical mindset with a deep foundation in human development 
-          to deliver quantified results in international environments.
-        </p>
-      </div>
+        .container {
+            max-width: 1000px;
+            margin: 0 auto;
+            padding: 20px;
+        }
 
-      <hr>
+        /* Hero Section */
+        .hero-section {
+            background: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)), url('https://images.unsplash.com/photo-1518655048521-f130df041f66?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1920&q=80') no-repeat center center/cover;
+            color: var(--light-text-color);
+            text-align: center;
+            padding: 100px 20px;
+            position: relative;
+            overflow: hidden;
+            border-bottom: 8px solid var(--accent-color);
+        }
 
-      <h3>Education & Professional Development</h3>
-      <table class="table" cellspacing="10">
-        <tr>
-          <td>9/2017 - 7/2021</td>
-          <td>
-            <strong>Hong Kong Baptist University</strong><br>
-            Bachelor of Arts (Hons) in Religion, Philosophy and Ethics 
-            <ul>
-              <li>Academic Honours: President's List</li>
-            </ul>
-          </td>
-        </tr>
-        <tr>
-          <td>—</td>
-          <td>
-            <strong>Hong Kong Baptist University</strong><br>
-            Higher Diploma in Early Childhood Education
-          </td>
-        </tr>
-        <tr>
-          <td>6/2019 - 8/2019</td>
-          <td>
-            <strong>Linköping University (Sweden)</strong><br>
-            Exchange Program
-          </td>
-        </tr>
-        <tr>
-          <td>7/2018 - 8/2018</td>
-          <td>
-            <strong>J.F. Oberlin University (Japan)</strong><br>
-            Exchange Program
-          </td>
-        </tr>
-      </table>
+        .hero-section::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(0, 0, 0, 0.5);
+            z-index: 1;
+        }
 
-      <hr>
+        .hero-content {
+            position: relative;
+            z-index: 2;
+        }
 
-      <h3>Work Experience</h3>
-      <table class="table" cellspacing="10">
-        <tr>
-          <td>09/2025 - Present</td>
-          <td>
-            <strong>Human Resources Officer</strong> | SOCAM Development Limited (Hong Kong)
-            <ul>
-              <li>Driving HR operational excellence for a workforce of 1,000+, managing the full employee lifecycle with an action-oriented mindset.</li>
-              <li>Engineered a data dashboard for payroll and vacancy tracking, resulting in a 20% increase in reporting accuracy and decision-making speed.</li>
-              <li>Spearheaded employee engagement initiatives that improved internal satisfaction scores through proactive query resolution and policy transparency.</li>
-            </ul>
-          </td>
-        </tr>
-        <tr>
-          <td>11/2024 - 05/2025</td>
-          <td>
-            <strong>Administrative Assistant</strong> | FutureGen Girls Foundation Limited (Hong Kong)
-            <ul>
-              <li>Executed end-to-end planning for high-profile events, achieving a 95% participant satisfaction rate through meticulous stakeholder management.</li>
-              <li>Optimized digital presence by managing CMS content, leading to a 15% measurable increase in website engagement and inquiries.</li>
-              <li>Digitized and maintained robust personnel databases for 50+ educational institutions, ensuring 100% data integrity and compliance.</li>
-            </ul>
-          </td>
-        </tr>
-        <tr>
-          <td>09/2023 - 08/2024</td>
-          <td>
-            <strong>Human Resources Assistant, C&B</strong> | Otis Elevator Company (H.K.) Limited (Hong Kong)
-            <ul>
-              <li>Managed full-scope C&B operations for 1,200 front-line employees with zero compliance errors over a 12-month period.</li>
-              <li>Automated monthly payroll processes using SAP and JDE, consistently delivering 100% on-time disbursements and tax reporting.</li>
-              <li>Accelerated the onboarding cycle by 10% through the strategic optimization of personnel data entry within Workday.</li>
-              <li>Resolved 90% of complex employee benefits and insurance queries on the first contact, enhancing HR service reputation.</li>
-            </ul>
-          </td>
-        </tr>
-        <tr>
-          <td>11/2022 - 05/2023</td>
-          <td>
-            <strong>Operation Assistant / Accountant</strong> | Senovo IT Limited (United Kingdom, London)
-            <ul>
-              <li>Led pan-European payroll and client service operations for 2,500 employees across 10+ countries, ensuring cross-border compliance.</li>
-              <li>Mitigated contract discrepancies by 15% through rigorous audit and collaboration with international partners at PwC, KPMG, and Deloitte.</li>
-              <li>Validated 2,500+ monthly expense claims and timesheets, achieving 100% contractual alignment and fiscal accuracy.</li>
-              <li>Orchestrated international conferences, managing complex logistics and diaries for global IT leadership teams.</li>
-            </ul>
-          </td>
-        </tr>
-        <tr>
-          <td>09/2021 - 05/2022</td>
-          <td>
-            <strong>Administrative and Progression Advisor</strong> | University of Sunderland (Hong Kong)
-            <ul>
-              <li>Boosted student retention to 90% by providing data-driven progression advice and empathetic coaching to over 100 students.</li>
-              <li>Produced comprehensive annual reports for the ERB, meeting 100% of regulatory deadlines and data standards.</li>
-              <li>Facilitated 15+ high-impact induction sessions for 300+ students, creating a structured and welcoming transition into higher education.</li>
-              <li>Increased cross-departmental efficiency by 20% through streamlined collaboration with finance and recruitment teams.</li>
-            </ul>
-          </td>
-        </tr>
-      </table>
+        .hero-content h1 {
+            font-family: 'Playfair Display', serif;
+            font-size: 4.5em;
+            margin-bottom: 10px;
+            line-height: 1.1;
+        }
 
-      <hr>
+        .hero-content h2 {
+            font-family: 'Montserrat', sans-serif;
+            font-size: 1.8em;
+            font-weight: 300;
+            margin-top: 0;
+            max-width: 800px;
+            margin-left: auto;
+            margin-right: auto;
+        }
 
-      <div class="skills">
-        <h2>My Skills & Credentials</h2>
-        <div class="skill-row">
-          <img class="hobbies" src="images/hobbies.png" alt="Computer Skills Icon">
-          <h3>Technical & HR Proficiency</h3>
-          <p class="description">
-            Generative AI Tools (Prompt Engineering), MS Office (Expert Excel), HRIS (Workday, SAP, JDE, CMS), HTML, Web Development, Photoshop, Canva.
-          </p>
+        .profile-photo {
+            width: 150px;
+            height: 150px;
+            border-radius: 50%;
+            border: 5px solid var(--light-text-color);
+            margin-top: 30px;
+            object-fit: cover;
+            box-shadow: 0 0 0 8px rgba(255, 255, 255, 0.2);
+        }
+
+        .contact-info {
+            text-align: center;
+            margin-top: 30px;
+            font-size: 1em;
+            color: var(--light-text-color);
+            position: relative;
+            z-index: 2;
+        }
+
+        .contact-info a {
+            color: var(--light-text-color);
+            text-decoration: none;
+            margin: 0 15px;
+            transition: color 0.3s ease;
+        }
+
+        .contact-info a:hover {
+            color: var(--accent-color);
+        }
+
+        /* Sections */
+        section {
+            background-color: var(--card-background);
+            margin: 30px 0;
+            padding: 40px;
+            border-radius: 8px;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+        }
+
+        h3 {
+            font-family: 'Playfair Display', serif;
+            font-size: 2.2em;
+            color: var(--primary-color);
+            text-align: center;
+            margin-bottom: 40px;
+            position: relative;
+        }
+
+        h3::after {
+            content: '';
+            width: 60px;
+            height: 3px;
+            background-color: var(--accent-color);
+            position: absolute;
+            left: 50%;
+            transform: translateX(-50%);
+            bottom: -10px;
+        }
+
+        /* About Me */
+        .about-me p {
+            font-size: 1.1em;
+            margin-bottom: 20px;
+            text-align: justify;
+        }
+
+        .value-pillars-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 25px;
+            margin-top: 40px;
+        }
+
+        .value-pillar-card {
+            background-color: var(--background-light);
+            padding: 30px;
+            border-radius: 8px;
+            text-align: center;
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.08);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        .value-pillar-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 6px 20px rgba(0, 0, 0, 0.12);
+        }
+
+        .value-pillar-card i {
+            font-size: 3em;
+            color: var(--accent-color);
+            margin-bottom: 15px;
+        }
+
+        .value-pillar-card h4 {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.4em;
+            color: var(--primary-color);
+            margin-bottom: 10px;
+        }
+
+        .value-pillar-card p {
+            font-size: 0.95em;
+            color: #555;
+            text-align: center;
+        }
+
+        /* Experience Timeline */
+        .timeline {
+            position: relative;
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 40px 0;
+        }
+
+        .timeline::after {
+            content: '';
+            position: absolute;
+            width: 4px;
+            background-color: var(--primary-color);
+            top: 0;
+            bottom: 0;
+            left: 50%;
+            margin-left: -2px;
+        }
+
+        .timeline-item {
+            padding: 10px 40px;
+            position: relative;
+            background-color: inherit;
+            width: 50%;
+        }
+
+        .timeline-item::after {
+            content: '';
+            position: absolute;
+            width: 25px;
+            height: 25px;
+            right: -17px;
+            background-color: var(--card-background);
+            border: 4px solid var(--accent-color);
+            top: 15px;
+            border-radius: 50%;
+            z-index: 1;
+        }
+
+        .timeline-item-left {
+            left: 0;
+        }
+
+        .timeline-item-right {
+            left: 50%;
+        }
+
+        .timeline-item-left::after {
+            left: -16px;
+        }
+
+        .timeline-item-right::after {
+            left: auto;
+            right: -16px;
+        }
+
+        .timeline-content {
+            padding: 20px 30px;
+            background-color: var(--card-background);
+            position: relative;
+            border-radius: 6px;
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.08);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        .timeline-content:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.12);
+        }
+
+        .timeline-content h4 {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.5em;
+            color: var(--primary-color);
+            margin-bottom: 5px;
+        }
+
+        .timeline-content p.date {
+            color: var(--accent-color);
+            font-size: 0.9em;
+            margin-bottom: 10px;
+        }
+
+        .timeline-content ul {
+            list-style-type: disc;
+            padding-left: 20px;
+            margin-top: 10px;
+            color: #555;
+        }
+
+        .timeline-content img {
+            max-width: 100%;
+            height: auto;
+            border-radius: 4px;
+            margin-top: 15px;
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+        }
+
+        /* Education */
+        .education-item {
+            margin-bottom: 25px;
+            padding: 20px;
+            background-color: var(--background-light);
+            border-radius: 8px;
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+        }
+
+        .education-item h4 {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.4em;
+            color: var(--primary-color);
+            margin-bottom: 5px;
+        }
+
+        .education-item p.degree {
+            color: #555;
+            font-size: 1em;
+            margin-bottom: 10px;
+        }
+
+        .education-item ul {
+            list-style-type: disc;
+            padding-left: 20px;
+            margin-top: 10px;
+            color: #555;
+        }
+
+        /* Skills & Certifications */
+        .skills-category h4 {
+            font-family: 'Montserrat', sans-serif;
+            font-size: 1.2em;
+            color: var(--secondary-color);
+            margin-top: 25px;
+            margin-bottom: 10px;
+            border-bottom: 1px dashed var(--border-color);
+            padding-bottom: 5px;
+        }
+
+        .skills-list {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+            margin-bottom: 20px;
+        }
+
+        .skill-tag {
+            background-color: #e0f2f7;
+            color: #2980b9;
+            padding: 8px 15px;
+            border-radius: 20px;
+            font-size: 0.9em;
+            white-space: nowrap;
+            transition: background-color 0.3s ease, color 0.3s ease;
+        }
+
+        .skill-tag:hover {
+            background-color: #2980b9;
+            color: var(--light-text-color);
+        }
+
+        /* Footer */
+        footer {
+            text-align: center;
+            margin-top: 40px;
+            padding: 20px;
+            font-size: 0.85em;
+            color: #777;
+            background-color: var(--card-background);
+            border-top: 1px solid var(--border-color);
+            border-radius: 8px;
+            box-shadow: 0 -2px 10px rgba(0, 0, 0, 0.03);
+        }
+
+        /* Responsive */
+        @media screen and (max-width: 768px) {
+            .hero-content h1 {
+                font-size: 3.5em;
+            }
+            .hero-content h2 {
+                font-size: 1.4em;
+            }
+            .timeline::after {
+                left: 31px;
+            }
+            .timeline-item {
+                width: 100%;
+                padding-left: 70px;
+                padding-right: 25px;
+            }
+            .timeline-item::before {
+                left: 60px;
+                border: medium solid white;
+                border-width: 10px 0 10px 10px;
+                border-color: transparent transparent transparent #fff;
+            }
+            .timeline-item-left::after, .timeline-item-right::after {
+                left: 15px;
+            }
+            .timeline-item-right {
+                left: 0%;
+            }
+        }
+
+        @media screen and (max-width: 480px) {
+            .hero-content h1 {
+                font-size: 2.5em;
+            }
+            .hero-content h2 {
+                font-size: 1.1em;
+            }
+            .container {
+                padding: 10px;
+            }
+            section {
+                padding: 20px;
+            }
+            h3 {
+                font-size: 1.8em;
+            }
+            .value-pillars-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="hero-section">
+        <div class="hero-content">
+            <img src="https://i.imgur.com/your_profile_photo.jpg" alt="Lola Choy" class="profile-photo">
+            <h1>Lola Choy</h1>
+            <h2>Human Growth Catalyst | Bridging Philosophy & Global HR for Meaningful Careers</h2>
+            <div class="contact-info">
+                <a href="tel:+85294026135"><i class="fas fa-phone"></i> +852 9402 6135</a>
+                <a href="mailto:smchoy49@gmail.com"><i class="fas fa-envelope"></i> smchoy49@gmail.com</a>
+                <a href="https://www.linkedin.com/in/yourlinkedinprofile" target="_blank"><i class="fab fa-linkedin"></i> LinkedIn</a>
+            </div>
         </div>
-        <div class="skill-row">
-          <img class="languages" src="images/languages.png" alt="Languages Icon">
-          <h3>Languages & Certifications</h3>
-          <p class="description2">
-            <strong>Languages:</strong> Cantonese (Native), English (Fluent), Mandarin (Fluent), Japanese (Intermediate, JLPT N3), German (Basic).<br>
-            <strong>Certifications:</strong> TOEIC Gold Certificate (Score: 860), LinkedIn 'What is Generative AI?', Google Digital Marketing Qualifications, St. John Ambulance First Aid Certificate, Practical Personal Financial Management Certificate.
-          </p>
-        </div>
-      </div>
-
-      <hr>
-
-      <div class="contact-me">
-        <h2>Get In Touch</h2>
-        <p class="contactmessage">Location: Kwai Chung, NT, Hong Kong | Open to International Assignments</p>
-        <p class="contactmessage">Email: smchoy49@gmail.com</p>
-        <p class="contactmessage">Phone: +852 9402 6135</p>
-        <a class="btn" href="mailto:smchoy49@gmail.com">CONTACT ME</a>
-      </div>
     </div>
 
-    <div class="bottom-container">
-      <a class="footer-link" href="https://marxplato.github.io/lolachoycv" target="_blank">CV Portfolio</a>
-      <p class="finalname">© Lola Choy.</p>
+    <div class="container">
+        <section class="about-me">
+            <h3>About Me</h3>
+            <p>
+                Over 2,400 years ago, Socrates famously declared, <strong>"The unexamined life is not worth living."</strong> In 2026, I am convinced of a modern corollary: <strong>"The unexamined career is a waste of potential."</strong>
+            </p>
+            <p>
+                Most people see Human Resources as a series of administrative processes; I see it as a philosophical inquiry into human potential. My career has been a journey of navigating the intersection of corporate complexity and human growth, driven by a simple belief: that every individual deserves a career built on purpose, not just a paycheck.
+            </p>
+            <p>
+                I am a lifelong learner, a language enthusiast, and a firm believer that the future of work belongs to those who can bridge the gap between technology (AI) and the human spirit.
+            </p>
+            <p>
+                <strong>From London to Hong Kong: Global Operations & Data Storytelling</strong><br>
+                My professional foundation was forged in the dynamic environment of multinational corporations, spanning from London to Hong Kong. In London, I thrived in an international setting, actively interacting with European colleagues and mastering the nuances of cross-cultural dynamics. I specialized in <strong>Data Storytelling</strong>, transforming complex HR metrics into compelling narratives that drove strategic decisions. Beyond operations, I also dedicated myself to <strong>mentoring students</strong>, guiding them to bridge the gap between their academic backgrounds and their future careers. It was through these experiences that I realized: behind every data point is a human story, and behind every process is an opportunity to foster growth.
+            </p>
+            <div class="value-pillars-grid">
+                <div class="value-pillar-card">
+                    <i class="fas fa-heart"></i>
+                    <h4>Empathetic People Development</h4>
+                    <p>Transforming the "human" in HR from a resource into a catalyst for innovation.</p>
+                </div>
+                <div class="value-pillar-card">
+                    <i class="fas fa-globe"></i>
+                    <h4>Global Operations Excellence</h4>
+                    <p>Leveraging my international exposure to navigate the complexities of MNCs with precision.</p>
+                </div>
+                <div class="value-pillar-card">
+                    <i class="fas fa-brain"></i>
+                    <h4>Analytical Strategic Impact</h4>
+                    <p>Using logic and data to build ethically sound, human-centric organizations.</p>
+                </div>
+            </div>
+        </section>
+
+        <section>
+            <h3>Professional Experience</h3>
+            <div class="timeline">
+                <div class="timeline-item timeline-item-left">
+                    <div class="timeline-content">
+                        <h4>Human Resources Officer | SOCAM Development Limited (Hong Kong)</h4>
+                        <p class="date">Sep 2025 – Present</p>
+                        <ul>
+                            <li><strong>Managed comprehensive HR operations for a workforce of over 1,000 employees</strong>, ensuring seamless execution of employee lifecycle processes.</li>
+                            <li><strong>Facilitated data-driven decision-making</strong> by maintaining accurate personnel records and generating insightful HR reports, contributing to <strong>20% improvement in reporting efficiency</strong>.</li>
+                            <li><strong>Fostered a positive workplace culture</strong> through effective employee relations and query resolution, resulting in <strong>improved employee satisfaction scores</strong>.</li>
+                        </ul>
+                        <img src="https://i.imgur.com/socam_placeholder.jpg" alt="SOCAM Development Limited" loading="lazy">
+                    </div>
+                </div>
+
+                <div class="timeline-item timeline-item-right">
+                    <div class="timeline-content">
+                        <h4>Administrative Assistant | FutureGen Girls Foundation Limited (Hong Kong)</h4>
+                        <p class="date">Nov 2024 – May 2025</p>
+                        <ul>
+                            <li><strong>Orchestrated end-to-end event planning and execution for multiple high-profile events</strong>, aligning closely with client preferences and organizational goals, achieving <strong>95% positive feedback</strong>.</li>
+                            <li><strong>Optimized digital presence by managing CMS content</strong>, enhancing digital presence and stakeholder engagement, leading to a <strong>15% measurable increase in website engagement and inquiries</strong>.</li>
+                            <li><strong>Digitized and maintained robust personnel databases for 50+ educational institutions and supporting partners</strong>, ensuring 100% data integrity and compliance.</li>
+                        </ul>
+                        <img src="https://i.imgur.com/futuregen_placeholder.jpg" alt="FutureGen Girls Foundation Limited" loading="lazy">
+                    </div>
+                </div>
+
+                <div class="timeline-item timeline-item-left">
+                    <div class="timeline-content">
+                        <h4>Human Resources Assistant, C&B | Otis Elevator Company (H.K.) Limited (Hong Kong)</h4>
+                        <p class="date">Sep 2023 – Aug 2024</p>
+                        <ul>
+                            <li><strong>Administered full-scope Compensation & Benefits operations for a workforce of approximately 1,200 front-line employees</strong>, ensuring <strong>100% accuracy and compliance</strong>.</li>
+                            <li><strong>Automated monthly payroll processes using SAP and JDE</strong>, consistently delivering 100% on-time disbursements and tax reporting.</li>
+                            <li><strong>Accelerated the onboarding cycle by 10%</strong> through the strategic optimization of personnel data entry within Workday.</li>
+                            <li><strong>Processed pension contributions and administered benefits programs for all employees</strong>, managing contract renewals and employment certifications efficiently.</li>
+                            <li><strong>Acted as the primary point of contact for employee queries</strong>, clarifying HR policies and ensuring understanding of insurance schemes, <strong>resolving 90% of issues on first contact</strong>.</li>
+                        </ul>
+                        <img src="https://i.imgur.com/otis_placeholder.jpg" alt="Otis Elevator Company" loading="lazy">
+                    </div>
+                </div>
+
+                <div class="timeline-item timeline-item-right">
+                    <div class="timeline-content">
+                        <h4>Operation Assistant / Accountant | Senovo IT Limited (United Kingdom, London)</h4>
+                        <p class="date">Nov 2022 – May 2023</p>
+                        <ul>
+                            <li><strong>Led pan-European payroll and client service operations for approximately 2,500 employees across 10+ European countries</strong>, ensuring timely and accurate disbursements.</li>
+                            <li><strong>Mitigated contract discrepancies by 15%</strong> through rigorous audit and collaboration with international partners at PwC, KPMG, and Deloitte.</li>
+                            <li><strong>Validated 2,500+ monthly expense claims and timesheets</strong>, achieving 100% contractual alignment and fiscal accuracy.</li>
+                            <li><strong>Orchestrated international events and conferences</strong>, demonstrating strong logistical and diary management skills, and achieving <strong>high participant satisfaction</strong>.</li>
+                        </ul>
+                        <img src="https://i.imgur.com/senovo_london_placeholder.jpg" alt="Senovo IT Limited London" loading="lazy">
+                    </div>
+                </div>
+
+                <div class="timeline-item timeline-item-left">
+                    <div class="timeline-content">
+                        <h4>Administrative and Progression Advisor | University of Sunderland (Hong Kong)</h4>
+                        <p class="date">Sep 2021 – May 2022</p>
+                        <ul>
+                            <li><strong>Boosted student retention to 90%</strong> by providing data-driven progression advice and empathetic coaching to over 100 students.</li>
+                            <li><strong>Produced comprehensive annual reports for the ERB</strong>, meeting 100% of regulatory deadlines and data standards.</li>
+                            <li><strong>Facilitated 15+ high-impact induction sessions for 300+ new students</strong>, creating a structured and welcoming transition into higher education.</li>
+                            <li><strong>Increased cross-departmental efficiency by 20%</strong> through streamlined collaboration with finance and recruitment teams.</li>
+                        </ul>
+                        <img src="https://i.imgur.com/sunderland_placeholder.jpg" alt="University of Sunderland" loading="lazy">
+                    </div>
+                </div>
+
+                <div class="timeline-item timeline-item-right">
+                    <div class="timeline-content">
+                        <h4>Tutorial Class Teacher | STARDIAN Company Ltd (Hong Kong)</h4>
+                        <p class="date">Sep 2019 – Jun 2021</p>
+                        <ul>
+                            <li><strong>Delivered engaging educational content to over 50 students</strong>, fostering academic growth and critical thinking, with <strong>average student performance increasing by 15%</strong>.</li>
+                        </ul>
+                        <img src="https://i.imgur.com/stardian_placeholder.jpg" alt="STARDIAN Company Ltd" loading="lazy">
+                    </div>
+                </div>
+
+                <div class="timeline-item timeline-item-left">
+                    <div class="timeline-content">
+                        <h4>Early Career & Internships (Selected)</h4>
+                        <p class="date">Various Dates</p>
+                        <ul>
+                            <li><strong>Intern, Innotech Experience & Placement</strong>, Pi Innovation Limited & HSBC (Nov 2020)</li>
+                            <li><strong>Student Helper</strong>, Hong Kong Baptist University (Oct 2017 – Jul 2018)</li>
+                            <li><strong>Telebet Services Assistant</strong>, The Hong Kong Jockey Club (Oct 2017 – Dec 2017)</li>
+                            <li><strong>Intern - Kindergarten Teacher</strong>, Christian Alliance Louey Choy Kwan Lok Kindergarten & Sun Island Kindergarten (Dec 2015 – May 2017)</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section>
+            <h3>Education & International Exposure</h3>
+
+            <div class="education-item">
+                <h4>Hong Kong Baptist University</h4>
+                <p class="degree">Bachelor of Arts (Hons) in Religion, Philosophy and Ethics | 2017 – 2021</p>
+                <ul>
+                    <li><strong>Academic Honours:</strong> President’s Honours Rolls (2019 – 2021)</li>
+                    <li><em>This rigorous program cultivated exceptional critical thinking, ethical reasoning, and analytical skills—foundational assets for understanding complex human behaviors and organizational dynamics. My philosophical training provides a unique lens for dissecting workplace challenges, fostering meaningful dialogue, and developing human-centric solutions in talent development and career coaching.</em></li>
+                </ul>
+            </div>
+
+            <div class="education-item">
+                <h4>International Exchange Programs</h4>
+                <p class="degree">Cross-Cultural Learning & Global Perspectives</p>
+                <ul>
+                    <li><strong>Linköping University, Sweden (2019):</strong> Summer Academy on "The Use (and Abuse) of Culture." Explored cross-cultural dynamics and their impact on global society. <img src="https://i.imgur.com/linkoping_placeholder.jpg" alt="Linköping University" loading="lazy"></li>
+                    <li><strong>J.F. Oberlin University, Japan (2018):</strong> Focused on Asian Business Cases and Japanese Management Styles, gaining insights into diverse corporate leadership models. <img src="https://i.imgur.com/oberlin_placeholder.jpg" alt="J.F. Oberlin University" loading="lazy"></li>
+                </ul>
+            </div>
+
+            <div class="education-item">
+                <h4>Hong Kong Baptist University</h4>
+                <p class="degree">Higher Diploma in Early Childhood Education (Merit) | 2015 – 2017</p>
+                <ul>
+                    <li><em>Acquired foundational knowledge in child development, pedagogical theories, and effective teaching methodologies. These principles are directly transferable to designing engaging learning experiences and fostering growth in adult professional development and coaching contexts.</em></li>
+                </ul>
+            </div>
+        </section>
+
+        <section>
+            <h3>Skills & Certifications</h3>
+            <div class="skills-category">
+                <h4>Technical & Digital Proficiency</h4>
+                <div class="skills-list">
+                    <span class="skill-tag">Generative AI Tools (Prompt Engineering)</span>
+                    <span class="skill-tag">MS Office (Expert Excel)</span>
+                    <span class="skill-tag">HRIS (Workday, SAP, JDE, CMS)</span>
+                    <span class="skill-tag">HTML</span>
+                    <span class="skill-tag">Web Development Basics</span>
+                    <span class="skill-tag">Photoshop</span>
+                    <span class="skill-tag">Canva</span>
+                </div>
+            </div>
+
+            <div class="skills-category">
+                <h4>Core Competencies</h4>
+                <div class="skills-list">
+                    <span class="skill-tag">Career Coaching</span>
+                    <span class="skill-tag">Talent Development</span>
+                    <span class="skill-tag">Instructional Design</span>
+                    <span class="skill-tag">Cross-cultural Communication</span>
+                    <span class="skill-tag">Data Storytelling</span>
+                    <span class="skill-tag">Employee Engagement</span>
+                    <span class="skill-tag">Process Optimization</span>
+                    <span class="skill-tag">Strategic Empathy</span>
+                </div>
+            </div>
+
+            <div class="skills-category">
+                <h4>Languages</h4>
+                <div class="skills-list">
+                    <span class="skill-tag">Cantonese (Native)</span>
+                    <span class="skill-tag">English (Fluent - TOEIC 860)</span>
+                    <span class="skill-tag">Mandarin (Fluent)</span>
+                    <span class="skill-tag">Japanese (Intermediate - JLPT N3)</span>
+                    <span class="skill-tag">German (Basic)</span>
+                </div>
+            </div>
+
+            <div class="skills-category">
+                <h4>Certifications</h4>
+                <div class="skills-list">
+                    <span class="skill-tag">LinkedIn "What is Generative AI?"</span>
+                    <span class="skill-tag">Google Digital Marketing Qualifications</span>
+                    <span class="skill-tag">St. John Ambulance First Aid Certificate</span>
+                    <span class="skill-tag">Practical Personal Financial Management</span>
+                </div>
+            </div>
+        </section>
+
+        <footer>
+            <p>&copy; 2026 Lola Choy. All rights reserved.</p>
+        </footer>
     </div>
 
-  </body>
+    <script>
+        // Smooth scrolling for anchor links (if any are added later)
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                document.querySelector(this.getAttribute('href')).scrollIntoView({
+                    behavior: 'smooth'
+                });
+            });
+        });
+    </script>
+</body>
 </html>
