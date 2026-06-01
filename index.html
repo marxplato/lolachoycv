@@ -1,3 +1,35 @@
+
+/
+
+Start free trial
+
+Share
+Lite
+我已經幫你移除咗嗰條中間線同埋紅色圓圈。
+代碼改動說明：
+移除視覺元素： 刪除咗 .timeline::after (垂直線) 同 .timeline-item::after (圓圈) 嘅 CSS 代碼。
+優化排版： 將工作經歷改為全寬度 (Full Width) 顯示，並調整咗背景顏色，令每一段經歷都好似一張獨立嘅卡片，視覺上更簡潔、易讀。
+現代化感： 移除咗左右交替嘅佈局，改為由上而下嘅單欄佈局，咁樣喺手機同電腦睇都會更一致，亦都更符合現代個人品牌網站嘅風格。
+你可以直接用呢份 new_interactive_cv.html 覆蓋你 GitHub 上嘅舊代碼。
+你覺得呢個「極簡版」嘅效果點樣？如果有邊度想再微調，隨時同我講！
+new_interactive_cv.html
+Code · 27.32 KB
+View all files in this task
+Task completed
+How was this result?
+Suggested follow-ups
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lola Choy - Human Growth Catalyst</title>
+    <link href="https://fonts.
+
+
+
+
+new_interactive_cv.html
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -193,61 +225,32 @@
             padding: 40px 0;
         }
 
-        .timeline::after {
-            content: '';
-            position: absolute;
-            width: 4px;
-            background-color: var(--primary-color);
-            top: 0;
-            bottom: 0;
-            left: 50%;
-            margin-left: -2px;
-        }
+        /* Removed .timeline::after for the vertical line */
 
         .timeline-item {
-            padding: 10px 40px;
+            padding: 10px 0; /* Adjusted padding */
             position: relative;
             background-color: inherit;
-            width: 50%;
+            width: 100%; /* Make full width */
         }
 
-        .timeline-item::after {
-            content: '';
-            position: absolute;
-            width: 25px;
-            height: 25px;
-            right: -17px;
-            background-color: var(--card-background);
-            border: 4px solid var(--accent-color);
-            top: 15px;
-            border-radius: 50%;
-            z-index: 1;
+        /* Removed .timeline-item::after for the circles */
+
+        .timeline-item-left, .timeline-item-right {
+            left: 0; /* Reset positioning */
+            width: 100%; /* Ensure full width */
         }
 
-        .timeline-item-left {
-            left: 0;
-        }
-
-        .timeline-item-right {
-            left: 50%;
-        }
-
-        .timeline-item-left::after {
-            left: -16px;
-        }
-
-        .timeline-item-right::after {
-            left: auto;
-            right: -16px;
-        }
+        /* Removed specific left/right after styles */
 
         .timeline-content {
             padding: 20px 30px;
-            background-color: var(--card-background);
+            background-color: var(--background-light); /* Changed to light background for contrast */
             position: relative;
             border-radius: 6px;
             box-shadow: 0 2px 10px rgba(0, 0, 0, 0.08);
             transition: transform 0.3s ease, box-shadow 0.3s ease;
+            margin-bottom: 20px; /* Add space between items */
         }
 
         .timeline-content:hover {
@@ -366,25 +369,18 @@
             .hero-content h2 {
                 font-size: 1.4em;
             }
-            .timeline::after {
-                left: 31px;
+            /* Removed timeline specific responsive styles */
+            .container {
+                padding: 10px;
             }
-            .timeline-item {
-                width: 100%;
-                padding-left: 70px;
-                padding-right: 25px;
+            section {
+                padding: 20px;
             }
-            .timeline-item::before {
-                left: 60px;
-                border: medium solid white;
-                border-width: 10px 0 10px 10px;
-                border-color: transparent transparent transparent #fff;
+            h3 {
+                font-size: 1.8em;
             }
-            .timeline-item-left::after, .timeline-item-right::after {
-                left: 15px;
-            }
-            .timeline-item-right {
-                left: 0%;
+            .value-pillars-grid {
+                grid-template-columns: 1fr;
             }
         }
 
@@ -418,7 +414,7 @@
             <div class="contact-info">
                 <a href="tel:+85294026135"><i class="fas fa-phone"></i> +852 9402 6135</a>
                 <a href="mailto:smchoy49@gmail.com"><i class="fas fa-envelope"></i> smchoy49@gmail.com</a>
-                <a href="https://www.linkedin.com/in/yourlinkedinprofile" target="_blank"><i class="fab fa-linkedin"></i> LinkedIn</a>
+                <a href="www.linkedin.com/in/lola-choy-24547616b"><i class="fab fa-linkedin"></i> LinkedIn</a>
             </div>
         </div>
     </div>
@@ -461,7 +457,7 @@
         <section>
             <h3>Professional Experience</h3>
             <div class="timeline">
-                <div class="timeline-item timeline-item-left">
+                <div class="timeline-item">
                     <div class="timeline-content">
                         <h4>Human Resources Officer | SOCAM Development Limited (Hong Kong)</h4>
                         <p class="date">Sep 2025 – Present</p>
@@ -474,7 +470,7 @@
                     </div>
                 </div>
 
-                <div class="timeline-item timeline-item-right">
+                <div class="timeline-item">
                     <div class="timeline-content">
                         <h4>Administrative Assistant | FutureGen Girls Foundation Limited (Hong Kong)</h4>
                         <p class="date">Nov 2024 – May 2025</p>
@@ -487,7 +483,7 @@
                     </div>
                 </div>
 
-                <div class="timeline-item timeline-item-left">
+                <div class="timeline-item">
                     <div class="timeline-content">
                         <h4>Human Resources Assistant, C&B | Otis Elevator Company (H.K.) Limited (Hong Kong)</h4>
                         <p class="date">Sep 2023 – Aug 2024</p>
@@ -502,7 +498,7 @@
                     </div>
                 </div>
 
-                <div class="timeline-item timeline-item-right">
+                <div class="timeline-item">
                     <div class="timeline-content">
                         <h4>Operation Assistant / Accountant | Senovo IT Limited (United Kingdom, London)</h4>
                         <p class="date">Nov 2022 – May 2023</p>
@@ -516,7 +512,7 @@
                     </div>
                 </div>
 
-                <div class="timeline-item timeline-item-left">
+                <div class="timeline-item">
                     <div class="timeline-content">
                         <h4>Administrative and Progression Advisor | University of Sunderland (Hong Kong)</h4>
                         <p class="date">Sep 2021 – May 2022</p>
@@ -530,7 +526,7 @@
                     </div>
                 </div>
 
-                <div class="timeline-item timeline-item-right">
+                <div class="timeline-item">
                     <div class="timeline-content">
                         <h4>Tutorial Class Teacher | STARDIAN Company Ltd (Hong Kong)</h4>
                         <p class="date">Sep 2019 – Jun 2021</p>
@@ -541,7 +537,7 @@
                     </div>
                 </div>
 
-                <div class="timeline-item timeline-item-left">
+                <div class="timeline-item">
                     <div class="timeline-content">
                         <h4>Early Career & Internships (Selected)</h4>
                         <p class="date">Various Dates</p>
@@ -655,3 +651,4 @@
     </script>
 </body>
 </html>
+如何優化CV吸引國際化公司招聘 - Manus
